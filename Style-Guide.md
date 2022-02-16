@@ -36,16 +36,18 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
   - Convert nouns from verbs (i.e. a condition of action ending in -ment, tion, al, ization, etc.) and abstract nouns into verbs.
 
 ### Audience
-- General guidelines:
-  - Write to your audience. 
-  - Consider that people read technical documents for different reasons and possess varying levels of technical expertise. The target audience dictates the level of detail and technical terminology. 
+1. **General guidelines**
+- Write to your audience. 
+- Consider that people read technical documents for different reasons and possess varying levels of technical expertise. The target audience dictates the level of detail and technical terminology. 
+2. **Audience Strategies**
 - Strategies for writing to experts:
   - If your audience consists solely of subject experts, you may not need to give extensive background or define key [technical terms](https://web.mit.edu/course/21/21.guide/techterm.htm) or [acronyms](https://web.mit.edu/course/21/21.guide/acronyms.htm).
   - If your audience includes general experts, provide sufficient background information and define any terms that might be unfamiliar.
   - Do not only present a concept to an expert. Also explain its parts and processes in detail.
 - Strategies for writing to mixed audiences:
-  - Begin with an [executive summary]() to present the gist of your document in understandable language.
-  - If appropriate, create separate documents for each [audience type](). Or, segment the document into sections targeting different audiences. Include in the front matter or introduction a short discussion of which sections are appropriate to each type of reader and to what purpose.
-  - If many of your readers are not experts, place all lengthy technical discussion in appendices that are referred to within the main body.
-  - Explain all technical terms thoroughly in any section that may be read by a lay reader.
-  - Include an exhaustive glossary section explaining all technical terms in either the front matter or the end matter.
+  - Begin with an [executive summary](https://web.mit.edu/course/21/21.guide/abstract.htm#exec-sum) to present the gist of your document in understandable language.
+  - If appropriate, create separate documents for each [audience type](https://web.mit.edu/course/21/21.guide/aud-type.htm). Or, segment the document into [sections](https://web.mit.edu/course/21/21.guide/sections.htm) targeting different audiences. Include in the [front matter](https://web.mit.edu/course/21/21.guide/front.htm) or [introduction](https://web.mit.edu/course/21/21.guide/introduc.htm) a short discussion of which sections are appropriate to each type of reader and to what [purpose](https://web.mit.edu/course/21/21.guide/purpose.htm).
+  - If many of your readers are not experts, place all lengthy technical discussion in [appendices](https://web.mit.edu/course/21/21.guide/appendix.htm) that are referred to within the [main body](https://web.mit.edu/course/21/21.guide/body.htm).
+  - Explain all [technical terms](https://web.mit.edu/course/21/21.guide/techterm.htm) thoroughly in any section that may be read by a [lay reader](https://web.mit.edu/course/21/21.guide/laypers.htm).
+  - Include an exhaustive [glossary](https://web.mit.edu/course/21/21.guide/termlist.htm) explaining all technical terms in either the front matter or the [end matter](https://web.mit.edu/course/21/21.guide/back.htm).
+
