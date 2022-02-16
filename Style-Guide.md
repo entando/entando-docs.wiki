@@ -17,11 +17,11 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
 ## Technical Writing Guidelines
 
 ### Language
-1. [**Active vs passive voice**](https://www.grammarly.com/blog/active-vs-passive-voice/)
+#### [Active vs passive voice](https://www.grammarly.com/blog/active-vs-passive-voice/)
 - Use active voice when possible for fewer words, livelier reading, improved communication.
 - 2:1 ratio of active voice (subject acts on object) to passive voice (subject acted upon).
 
-2. **Verbs**
+2. Verbs
 - Use simple tenses when possible:
   - Simple tenses are present and past, e.g I go, she went.
   - Avoid future or progressive tenses such as: is going, will be going, they will go, was going.
