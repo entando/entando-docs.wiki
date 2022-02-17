@@ -17,7 +17,7 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
 ## Technical Writing Guidelines
 
 ### Language
-1. [**Active vs passive voice**](https://www.grammarly.com/blog/active-vs-passive-voice/)
+**1.** [**Active vs passive voice**](https://www.grammarly.com/blog/active-vs-passive-voice/)
 - Use active voice to achieve fewer words, livelier reading and improved communication.
 - Maintain a 2:1 ratio of active voice (subject acts on object) to passive voice (subject acted upon).
 
