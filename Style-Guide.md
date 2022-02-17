@@ -68,8 +68,10 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
   - Create trust and credibility.
 
 **3. Tutorials**
+
 **Structure**
 - Organize the page with the following structure. Note: this is the recommended starting point, not a template. Add and remove sections as they are relevant.
+
   - Introduction
   - Installation
     - Prerequisites
