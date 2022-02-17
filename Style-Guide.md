@@ -69,33 +69,33 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
 
 **3. Tutorials**
 
-**Structure**
-- Organize the page with the following structure. Note: this is the recommended starting point, not a template. Add and remove sections as they are relevant.
+- Structure:
+  - Organize the page with the following structure. Note: this is the recommended starting point, not a template. Add and remove sections as they are relevant.
 
-  - Introduction
-  - Installation
-    - Prerequisites
-    - Installation Steps
-  - Application Details
-  - Resources
-    - Source Code
+    - Introduction
+    - Installation
+      - Prerequisites
+      - Installation Steps
+    - Application Details
+    - Resources
+      - Source Code
 
-- Example: Entando Customer Portal
+  - Example: Entando Customer Portal
 
-**Content**
-- Write in service of the objective.
-- Minimum information necessary to explain the task and satisfy requirements.
-- Minimum changes to default settings and processes.
-- Separation of instruction and discussion (esp. when converting blog posts).
+- Content:
+  - Write in service of the objective.
+  - Minimum information necessary to explain the task and satisfy requirements.
+  - Minimum changes to default settings and processes.
+  - Separation of instruction and discussion (esp. when converting blog posts).
 
 **4. Informational and Instructional Content**
 - Refer to these sample paragraphs for the style our documents should strive to maintain.
 
 ### Tone
-- Pronouns:
-  - Use “you” as needed, particularly for tutorials, to refer to the reader/user. 
-  - “We” can be used to refer to Entando as a company or application.
-  - Do not mix “we” and “you” when writing tutorials.
+**1. Pronouns**
+- Use “you” as needed, particularly for tutorials, to refer to the reader/user. 
+- “We” can be used to refer to Entando as a company or application.
+- Do not mix “we” and “you” when writing tutorials.
 
 ### Page Components
 **1. Lists**
@@ -114,7 +114,7 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
   - Use to make documents easy to scan. 
   - Use sparingly; save this styling element for key thoughts, takeaways, questions.
   - Use for headers to better organize a page or draw attention to a section.
-_Italics_:
+- _Italics_:
   - Minimize use except for titles of books or magazines.
 - `Backticks`:
   - Language understood by an interpreter (e.g. commands, variable assignments, field inputs).
@@ -130,7 +130,7 @@ _Italics_:
 - Image content should be limited to essential visual elements:
   - Images should be confined to the portion of a UI or component under discussion, such as an MFE graphic or menu. 
   - Page headers and extraneous elements should be omitted to alleviate the burden of image maintenance necessitated by updates.
-- Images should not exceed 350kb to avoid noticeable latency in rendering. Use <www.tinypng.com> to reduce file size while maintaining quality.
+- Images should not exceed 350kb to avoid noticeable latency in rendering. Use [www.tinypng.com](www.tinypng.com) to reduce file size while maintaining quality.
 
 ### Conventions
 **1. Acronyms and Initialisms**
