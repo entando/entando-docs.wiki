@@ -21,7 +21,7 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
 - Use active voice to achieve fewer words, livelier reading and improved communication.
 - Maintain a 2:1 ratio of active voice (subject acts on object) to passive voice (subject acted upon).
 
-2. **Verbs**
+**2. Verbs**
 - Use simple tenses when possible:
   - Simple tenses are present and past, e.g I go, she went.
   - Avoid future or progressive tenses such as: is going, will be going, they will go, was going.
@@ -36,10 +36,10 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
   - Convert nouns from verbs (i.e. a condition of action ending in -ment, tion, al, ization, etc.) and abstract nouns into verbs.
 
 ### Audience
-1. **General guidelines**
+**1. General guidelines**
 - Write to your audience. 
 - Consider that people read technical documents for different reasons and possess varying levels of technical expertise. The target audience dictates the level of detail and technical terminology. 
-2. **Audience Strategies**
+**2. Audience Strategies**
 - Strategies for writing to experts:
   - If your audience consists solely of subject experts, you may not need to give extensive background or define key [technical terms](https://web.mit.edu/course/21/21.guide/techterm.htm) or [acronyms](https://web.mit.edu/course/21/21.guide/acronyms.htm).
   - If your audience includes general experts, provide sufficient background information and define any terms that might be unfamiliar.
