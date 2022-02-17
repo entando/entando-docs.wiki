@@ -52,3 +52,30 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
   - Explain all [technical terms](https://web.mit.edu/course/21/21.guide/techterm.htm) thoroughly in any section that may be read by a [lay reader](https://web.mit.edu/course/21/21.guide/laypers.htm).
   - Include an exhaustive [glossary](https://web.mit.edu/course/21/21.guide/termlist.htm) explaining all technical terms in either the front matter or the [end matter](https://web.mit.edu/course/21/21.guide/back.htm).
 
+## House Rules
+
+### Writing Style
+**1. General**
+- Limit details and explanations to company contributions, which are concepts, processes and solutions. Supplementary information and prerequisites must be referenced to provide context and clarity, but the reader should be pointed to the source material via external links.
+
+**2. Introductions**
+- Explicit Goals:
+  - Clearly state the purpose of the document. 
+  - Tutorial: explain the objective and motivation.
+  - Informational document: educate the audience (e.g. wrt a concept or feature).
+- Implicit Goals:
+  - Establish a relationship with the reader.
+  - Create trust and credibility.
+
+**3. Tutorials**
+**Structure**
+- Organize the page with the following structure. Note: this is the recommended starting point, not a template. Add and remove sections as they are relevant.
+  - Introduction
+  - Installation
+    - Prerequisites
+    - Installation Steps
+  - Application Details
+  - Resources
+    - Source Code
+
+
