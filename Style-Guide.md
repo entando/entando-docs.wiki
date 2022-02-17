@@ -39,6 +39,7 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
 **1. General guidelines**
 - Write to your audience. 
 - Consider that people read technical documents for different reasons and possess varying levels of technical expertise. The target audience dictates the level of detail and technical terminology. 
+
 **2. Audience Strategies**
 - Strategies for writing to experts:
   - If your audience consists solely of subject experts, you may not need to give extensive background or define key [technical terms](https://web.mit.edu/course/21/21.guide/techterm.htm) or [acronyms](https://web.mit.edu/course/21/21.guide/acronyms.htm).
