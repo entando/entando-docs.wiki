@@ -68,20 +68,16 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
   - Create trust and credibility.
 
 **3. Tutorials**
-
 - Structure:
   - Organize the page with the following structure. Note: this is the recommended starting point, not a template. Add and remove sections as they are relevant.
-
-    - Introduction
-    - Installation
-      - Prerequisites
-      - Installation Steps
-    - Application Details
-    - Resources
-      - Source Code
-
+    - _Introduction_
+    - _Installation_
+      - _Prerequisites_
+      - _Installation Steps_
+    - _Application Details_
+    - _Resources_
+      - _Source Code_
   - Example: Entando Customer Portal
-
 - Content:
   - Write in service of the objective.
   - Minimum information necessary to explain the task and satisfy requirements.
