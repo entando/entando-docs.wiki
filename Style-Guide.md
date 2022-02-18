@@ -85,7 +85,7 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
   - Separation of instruction and discussion (esp. when converting blog posts).
 
 **4. Informational and Instructional Content**
-- Refer to these sample paragraphs for the style our documents should strive to maintain.
+- Refer to these [sample paragraphs] for the style our documents should strive to maintain.
 
 ### Tone
 **1. Pronouns**
@@ -134,7 +134,7 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
 - Do not include if the term will not be repeated 3x or more on the same page.
 
 **2. Common Formats**
-- Refer to this list to ensure that terms are formatted appropriately and consistently.
+- Refer to [this list](https://github.com/entando/entando-docs/wiki/Format-of-Common-Terms) to ensure that terms are formatted appropriately and consistently.
 - Refer to [Entando's Glossary](https://docs.google.com/spreadsheets/d/1pwazc1a54jevudxCwFJ3LD--H0w7wKh-DgO3lG7EYrI/edit#gid=1667142327) for a complete list of terms related to our product.
 
 **3. Capitalizations**
