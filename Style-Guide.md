@@ -126,7 +126,8 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
 - Image content should be limited to essential visual elements:
   - Images should be confined to the portion of a UI or component under discussion, such as an MFE graphic or menu. 
   - Page headers and extraneous elements should be omitted to alleviate the burden of image maintenance necessitated by updates.
-- Images should not exceed 350kb to avoid noticeable latency in rendering. Use [www.tinypng.com](www.tinypng.com) to reduce file size while maintaining quality.
+- Images should not exceed 100kb to avoid noticeable latency in rendering. Use [www.tinypng.com](www.tinypng.com) to reduce file size while maintaining quality.
+- Image size should not be hardcoded to avoid incorrect dimensions and overhead when updating.
 
 ### Conventions
 **1. Acronyms and Initialisms**
