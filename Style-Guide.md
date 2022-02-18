@@ -77,7 +77,7 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
     - _Application Details_
     - _Resources_
       - _Source Code_
-  - Example: Entando Customer Portal
+  - Example: [Entando Customer Portal structure](https://github.com/entando/entando-docs/wiki/Sample-Tutorial-Sections)
 - Content:
   - Write in service of the objective.
   - Minimum information necessary to explain the task and satisfy requirements.
