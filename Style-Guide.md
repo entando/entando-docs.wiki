@@ -85,7 +85,7 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
   - Separation of instruction and discussion (esp. when converting blog posts).
 
 **4. Informational and Instructional Content**
-- Refer to these [sample paragraphs] for the style our documents should strive to maintain.
+- Refer to these [sample paragraphs](https://github.com/entando/entando-docs/wiki/Samples-of-Instructional-and-Informational-Content) for the style our documents should strive to maintain.
 
 ### Tone
 **1. Pronouns**
@@ -141,7 +141,19 @@ Writing should be data-rich and precise. Descriptive writing should use quantifi
 - Capitalize a singular noun when “Entando” precedes it to indicate a proprietary entity (e.g. Entando Application).
 - Do not capitalize a plural noun when “Entando” precedes it; plurality presumes generalization (e.g. Entando bundles).
  
+## References
 
+- [AIAA presentation on tech writing](https://www.aiaa.org/docs/default-source/uploadedfiles/career/career-center/technical-writing-park.pdf?sfvrsn=22882b88_0) (informed section on verb usage)
+- [Mayfield Guide to Tech Writing from MIT](https://web.mit.edu/course/21/21.guide/home.htm)
+  - [Audience](https://web.mit.edu/course/21/21.guide/audience.htm)
+  - [Page format](https://web.mit.edu/course/21/21.guide/layout.htm) (title page and sample page with headers or footers)
+  - [Numbering systems](https://web.mit.edu/course/21/21.guide/enumera.htm) (page, graphics, sections)
+  - [Headings and subheadings](https://web.mit.edu/course/21/21.guide/headxsh.htm)
+  - [Bibliography, notes, and references](https://web.mit.edu/course/21/21.guide/csxlr.htm)
+  - [Graphics elements](https://web.mit.edu/course/21/21.guide/grfxfig.htm)
+  - [Usage](https://web.mit.edu/course/21/21.guide/usage.htm)
+- [Pragmatic Engineer Newsletter](https://newsletter.pragmaticengineer.com/p/becoming-a-better-writer)
+- [The Elements of Style](https://en.wikipedia.org/wiki/The_Elements_of_Style)
 
 
 
