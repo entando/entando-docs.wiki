@@ -2,17 +2,17 @@
 
 ## General Writing Tenets
 
-1. Value the reader’s time more than your own.
+Value the reader’s time more than your own.
 
-2. Justify product existence by demonstrating the value.
+Justify product existence by demonstrating the value.
 
-3. Tone should be author-agnostic. Each sentence must be factual with no bias, interpretations, speculation.
+Tone should be author-agnostic. Each sentence must be factual with no bias, interpretations, speculation.
 
-4. Language should be clear and concise. The goal is for content to be understandable and unambiguous using minimal and simplified language.
+Language should be clear and concise. The goal is for content to be understandable and unambiguous using minimal and simplified language.
 
-5. Eliminate non-essential, duplicate or introductory language.
+Eliminate non-essential, duplicate or introductory language.
 
-6. Writing should be data-rich and precise. Descriptive writing should use quantifiable adjectives (e.g. maximum, majority). Quantities should be numeric and represented by a value/range, order of magnitude, or percentage.
+Writing should be data-rich and precise. Descriptive writing should use quantifiable adjectives (e.g. maximum, majority). Quantities should be numeric and represented by a value/range, order of magnitude, or percentage.
 
 ## Technical Writing Guidelines
 
