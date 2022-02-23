@@ -12,7 +12,7 @@
 
 5. Language should be concise. Eliminate non-essential, duplicate or introductory language.
 
-6. Writing should be data-rich. More number of words should be dedicated to inform the reader of what, where, when, how, or why in a given paragraph such that it is dense with information. When describing something, use adjectives that are quantifiable such as maximum, or majority. Quantities should be numeric and represented by a value/range, order of magnitude, or percentage.
+6. Writing should be data-rich and dense with information. When describing something, use adjectives that are quantifiable such as maximum, or majority. Quantities should be numeric and represented by a value/range, order of magnitude, or percentage.
 
 7. Editing should be a crucial part of the writing process. 
 
