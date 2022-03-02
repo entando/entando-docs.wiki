@@ -1,6 +1,6 @@
 # Entando Style Guide
 
-## General Writing Tenets
+## Writing Tenets
 
 1. Value the reader’s time more than your own.
 
@@ -12,12 +12,43 @@
 
 5. Language should be concise. Eliminate non-essential, duplicate or introductory language.
 
-6. Writing should be data-rich and dense with information. When describing something, use adjectives that are quantifiable such as maximum, or majority. Quantities should be numeric and represented by a value/range, order of magnitude, or percentage.
+6. Editing should be a crucial part of the writing process. 
 
-7. Editing should be a crucial part of the writing process. 
+## Audience
+### General guidelines
+- Write to your audience. 
+- Consider that people read technical documents for different reasons and possess varying levels of technical expertise. The target audience dictates the level of detail and technical terminology. 
+
+### Audience Strategies
+**1. Strategies for writing to experts**
+- If your audience consists solely of subject experts, you may not need to give extensive background or define key [technical terms](https://web.mit.edu/course/21/21.guide/techterm.htm) or [acronyms](https://web.mit.edu/course/21/21.guide/acronyms.htm).
+- If your audience includes general experts, provide sufficient background information and define any terms that might be unfamiliar.
+  - Do not only present a concept to a general expert. Also explain its parts and processes in detail.
+
+**2. Strategies for writing to mixed audiences**
+- Begin with an [executive summary](https://web.mit.edu/course/21/21.guide/abstract.htm#exec-sum) to present the gist of your document in understandable language.
+- If appropriate, create separate documents for each [audience type](https://web.mit.edu/course/21/21.guide/aud-type.htm). Or, segment the document into [sections](https://web.mit.edu/course/21/21.guide/sections.htm) targeting different audiences. Include in the [front matter](https://web.mit.edu/course/21/21.guide/front.htm) or [introduction](https://web.mit.edu/course/21/21.guide/introduc.htm) a short discussion of which sections are appropriate to each type of reader and to what [purpose](https://web.mit.edu/course/21/21.guide/purpose.htm).
+- If many of your readers are not experts, place all lengthy technical discussion in [appendices](https://web.mit.edu/course/21/21.guide/appendix.htm) that are referred to within the [main body](https://web.mit.edu/course/21/21.guide/body.htm).
+- Explain all [technical terms](https://web.mit.edu/course/21/21.guide/techterm.htm) thoroughly in any section that may be read by a [lay reader](https://web.mit.edu/course/21/21.guide/laypers.htm).
+- Include an exhaustive [glossary](https://web.mit.edu/course/21/21.guide/termlist.htm) explaining all technical terms in either the front matter or the [end matter](https://web.mit.edu/course/21/21.guide/back.htm).
+
+## General Writing
+### Introductions
+**1. Explicit Goals**
+  - Clearly state the purpose of the document. 
+  - Tutorial: explain the objective and motivation.
+  - Informational document: educate the audience (e.g. wrt a concept or feature).
+
+**2. Implicit Goals**
+  - Establish a relationship with the reader.
+  - Create trust and credibility.
+
+### Content Body
+- Limit details and explanations to company contributions, which are concepts, processes and solutions. Supplementary information and prerequisites must be referenced to provide context and clarity, but the reader should be pointed to the source material via external links.
+- Writing should be data-rich and dense with information. When describing something, use adjectives that are quantifiable such as maximum, or majority. Quantities should be numeric and represented by a value/range, order of magnitude, or percentage.
+
 
 ## Technical Writing Guidelines
-
 ### Language
 **1.** [**Active vs passive voice**](https://www.grammarly.com/blog/active-vs-passive-voice/)
 - Use active voice to achieve fewer words, livelier reading and improved communication.
@@ -27,7 +58,7 @@
 - Use simple tenses when possible:
   - Simple tenses are present and past, e.g I go, she went.
   - Avoid future or progressive tenses such as: is going, will be going, they will go, was going.
-- Use present tense as much as possible:
+- Use present tense when possible:
   - Staying in the present is important when describing the operation of modern electronics or software.  It’s normal to expect to move into the future tense when describing two successive events.  However, the present tense effectively implies the instantaneous nature of sequential computing operations.
   - Exceptions to the present tense are past actions and future plans.
 - Verbs usage (reference [BC Campus Tech Writing Essentials](https://pressbooks.bccampus.ca/technicalwriting/chapter/importanceverbs/)):
@@ -37,57 +68,27 @@
   - Avoid “to be” verbs (am, is, are, was, were, being, been, be) in favor of verbs describing the action.
   - Convert nouns from verbs (i.e. a condition of action ending in -ment, tion, al, ization, etc.) and abstract nouns into verbs.
 
-### Audience
-**1. General guidelines**
-- Write to your audience. 
-- Consider that people read technical documents for different reasons and possess varying levels of technical expertise. The target audience dictates the level of detail and technical terminology. 
-
-**2. Audience Strategies**
-- Strategies for writing to experts:
-  - If your audience consists solely of subject experts, you may not need to give extensive background or define key [technical terms](https://web.mit.edu/course/21/21.guide/techterm.htm) or [acronyms](https://web.mit.edu/course/21/21.guide/acronyms.htm).
-  - If your audience includes general experts, provide sufficient background information and define any terms that might be unfamiliar.
-  - Do not only present a concept to an expert. Also explain its parts and processes in detail.
-- Strategies for writing to mixed audiences:
-  - Begin with an [executive summary](https://web.mit.edu/course/21/21.guide/abstract.htm#exec-sum) to present the gist of your document in understandable language.
-  - If appropriate, create separate documents for each [audience type](https://web.mit.edu/course/21/21.guide/aud-type.htm). Or, segment the document into [sections](https://web.mit.edu/course/21/21.guide/sections.htm) targeting different audiences. Include in the [front matter](https://web.mit.edu/course/21/21.guide/front.htm) or [introduction](https://web.mit.edu/course/21/21.guide/introduc.htm) a short discussion of which sections are appropriate to each type of reader and to what [purpose](https://web.mit.edu/course/21/21.guide/purpose.htm).
-  - If many of your readers are not experts, place all lengthy technical discussion in [appendices](https://web.mit.edu/course/21/21.guide/appendix.htm) that are referred to within the [main body](https://web.mit.edu/course/21/21.guide/body.htm).
-  - Explain all [technical terms](https://web.mit.edu/course/21/21.guide/techterm.htm) thoroughly in any section that may be read by a [lay reader](https://web.mit.edu/course/21/21.guide/laypers.htm).
-  - Include an exhaustive [glossary](https://web.mit.edu/course/21/21.guide/termlist.htm) explaining all technical terms in either the front matter or the [end matter](https://web.mit.edu/course/21/21.guide/back.htm).
-
 ## House Rules
-
-### Writing Style
+### Content
 **1. General**
-- Limit details and explanations to company contributions, which are concepts, processes and solutions. Supplementary information and prerequisites must be referenced to provide context and clarity, but the reader should be pointed to the source material via external links.
+- Write in service of the objective.
+- Minimum information necessary to explain the task and satisfy requirements.
+- Minimum changes to default settings and processes.
+- Separation of instruction and discussion (esp. when converting blog posts).
 
-**2. Introductions**
-- Explicit Goals:
-  - Clearly state the purpose of the document. 
-  - Tutorial: explain the objective and motivation.
-  - Informational document: educate the audience (e.g. wrt a concept or feature).
-- Implicit Goals:
-  - Establish a relationship with the reader.
-  - Create trust and credibility.
-
-**3. Tutorials**
-- Structure:
-  - Organize the page with the following structure. Note: this is the recommended starting point, not a template. Add and remove sections as they are relevant.
-    - _Introduction_
-    - _Installation_
-      - _Prerequisites_
-      - _Installation Steps_
-    - _Application Details_
-    - _Resources_
-      - _Source Code_
-  - Example: [Entando Customer Portal structure](https://github.com/entando/entando-docs/wiki/Sample-Tutorial-Sections)
-- Content:
-  - Write in service of the objective.
-  - Minimum information necessary to explain the task and satisfy requirements.
-  - Minimum changes to default settings and processes.
-  - Separation of instruction and discussion (esp. when converting blog posts).
-
-**4. Informational and Instructional Content**
+**2. Informational and Instructional Paragraphs**
 - Refer to these [sample paragraphs](https://github.com/entando/entando-docs/wiki/Samples-of-Instructional-and-Informational-Content) for the style our documents should strive to maintain.
+
+**3. Tutorial Structure**
+- Organize the page with the following structure. Note: this is the recommended starting point, not a template. Add and remove sections as they are relevant.
+  - _Introduction_
+  - _Installation_
+    - _Prerequisites_
+    - _Installation Steps_
+  - _Application Details_
+  - _Resources_
+    - _Source Code_
+- Example: [Entando Customer Portal structure](https://github.com/entando/entando-docs/wiki/Sample-Tutorial-Sections)
 
 ### Tone
 **1. Pronouns**
@@ -97,7 +98,7 @@
 
 ### Page Components
 **1. Lists**
-- General guidelines:
+- General Guidelines:
   - Use lists for complex information with multiple attributes, e.g. within introductions.
   - Use periods as needed. Uniform use within a list.
   - Capitalize the first word.
