@@ -1,0 +1,14 @@
+## General Writing
+### Introductions
+**1. Explicit Goals**
+  - Clearly state the purpose of the document. 
+  - Tutorial: explain the objective and motivation.
+  - Informational document: educate the audience (e.g. wrt a concept or feature).
+
+**2. Implicit Goals**
+  - Establish a relationship with the reader.
+  - Create trust and credibility.
+
+### Content Body
+- Limit details and explanations to company contributions, which are concepts, processes and solutions. Supplementary information and prerequisites must be referenced to provide context and clarity, but the reader should be pointed to the source material via external links.
+- Writing should be data-rich and dense with information. When describing something, use adjectives that are quantifiable such as maximum, or majority. Quantities should be numeric and represented by a value/range, order of magnitude, or percentage.
