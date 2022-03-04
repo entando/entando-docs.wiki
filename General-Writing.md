@@ -1,4 +1,3 @@
-## General Writing
 ### Introductions
 **1. Explicit Goals**
   - Clearly state the purpose of the document. 
