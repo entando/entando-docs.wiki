@@ -1,5 +1,5 @@
 ## [Style Guide](Style-Guide)
-### [Audience](style guide#audience)
+### [Audience](Style-Guide#Audience)
 ## [Audience]
 ## [General Writing]
 ## [Technical Writing Guidelines]
