@@ -5,5 +5,5 @@
 ## [House Rules](House-Rules)
 ## [Format of Common Terms](Format-of-Common-Terms)
 ## [Tutorial Example](Sample-Tutorial-Sections)
-## [[Instructional and Informational Samples](samples-of-instructional-and-informational-content)]
+## [Instructional and Informational Samples](samples-of-instructional-and-informational-content)
 ## [References](References)
