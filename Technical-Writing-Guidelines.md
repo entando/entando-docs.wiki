@@ -1,4 +1,3 @@
-## Technical Writing Guidelines
 ### Language
 **1.** [**Active vs passive voice**](https://www.grammarly.com/blog/active-vs-passive-voice/)
 - Use active voice to achieve fewer words, livelier reading and improved communication.
