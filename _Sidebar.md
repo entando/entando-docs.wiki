@@ -1,5 +1,5 @@
-## [Style Guide](Style-Guide)
-## [Audience](Audience)
+# [Entando Style Guide](Style-Guide)
+## [Tenets and Audience](Style-Guide)
 ## [General Writing](General-Writing)
 ## [Technical Writing Guidelines](Technical-Writing-Guidelines)
 ## [House Rules](House-Rules)
