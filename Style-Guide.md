@@ -10,9 +10,9 @@
 
 4. Language should be clear. The goal is for content to be understandable and unambiguous using minimal and simple language.
 
-5. Language should be concise. Eliminate non-essential, duplicate or introductory language.
+5. Wording should be concise. Eliminate non-essential or duplicate language and introductory clauses.
 
-6. Editing should be a crucial part of the writing process. 
+6. Iterating and refining documentation as a team should be a crucial part of the writing process. 
 
 ## Audience
 ### General guidelines
