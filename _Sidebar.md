@@ -1,4 +1,4 @@
-# [Entando Style Guide](Style-Guide)
+# Entando Style Guide
 ## [Tenets and Audience](Style-Guide)
 ## [General Writing](General-Writing)
 ## [Technical Writing Guidelines](Technical-Writing-Guidelines)
