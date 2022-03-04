@@ -26,7 +26,7 @@
 
 **2. Strategies for writing to mixed audiences**
 
-The following strategies are particularly relevant to pages visited when learning about Entando, such as Getting Started, Tutorials Overview, and Solution Templates. 
+The following strategies are particularly relevant to introductory pages such as Getting Started, Tutorials Overview, and Solution Templates, when the user is first learning about Entando. 
 - Begin with an [executive summary](https://web.mit.edu/course/21/21.guide/abstract.htm#exec-sum) to present the gist of your document in understandable language.
 - If appropriate, segment the document into [sections](https://web.mit.edu/course/21/21.guide/sections.htm) targeting different audiences. Include in the [front matter](https://web.mit.edu/course/21/21.guide/front.htm) or [introduction](https://web.mit.edu/course/21/21.guide/introduc.htm) a short discussion of which sections are appropriate to each type of reader and to what [purpose](https://web.mit.edu/course/21/21.guide/purpose.htm). Another option is to create separate documents for each [audience type](https://web.mit.edu/course/21/21.guide/aud-type.htm). 
 - Explain all [technical terms](https://web.mit.edu/course/21/21.guide/techterm.htm) thoroughly in any section that may be read by a [lay reader](https://web.mit.edu/course/21/21.guide/laypers.htm).
