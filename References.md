@@ -1,12 +1,14 @@
+- [AIAA Effective Technical Writing Elements](https://www.aiaa.org/docs/default-source/uploadedfiles/career/career-center/technical-writing-park.pdf?sfvrsn=22882b88_0)
+- [Mayfield Guide to Tech Writing from MIT](https://web.mit.edu/course/21/21.guide/home.htm)
+  - [Audience](https://web.mit.edu/course/21/21.guide/audience.htm)
+  - [Page format](https://web.mit.edu/course/21/21.guide/layout.htm)
+  - [Numbering systems](https://web.mit.edu/course/21/21.guide/enumera.htm)
+  - [Headings and subheadings](https://web.mit.edu/course/21/21.guide/headxsh.htm)
+  - [Bibliography, notes, and references](https://web.mit.edu/course/21/21.guide/csxlr.htm)
+  - [Graphics elements](https://web.mit.edu/course/21/21.guide/grfxfig.htm)
+  - [Usage](https://web.mit.edu/course/21/21.guide/usage.htm)
+- [Pragmatic Engineer Newsletter](https://newsletter.pragmaticengineer.com/p/becoming-a-better-writer)
+- [The Elements of Style](https://en.wikipedia.org/wiki/The_Elements_of_Style)
 
-AIAA Effective Technical Writing Elements
-Mayfield Guide to Tech Writing from MIT
-Audience
-Page format
-Numbering systems
-Headings and subheadings
-Bibliography, notes, and references
-Graphics elements
-Usage
-Pragmatic Engineer Newsletter
-The Elements of Style
+
+
