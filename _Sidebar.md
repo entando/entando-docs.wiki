@@ -1,9 +1,8 @@
 ## [Style Guide](Style-Guide)
-### [Audience](Style-Guide#Audience)
-## [Audience]
-## [General Writing]
-## [Technical Writing Guidelines]
-## [House Writing Rules]
+## [Audience](Audience)
+## [General Writing](General-Writing)
+## [Technical Writing Guidelines](General-Writing)
+## [House Rules](House-Rules)
 ## [Format of Common Terms](Format-of-Common-Terms)
 ## [Tutorial Example](Sample-Tutorial-Sections)
 ## [References](References)
