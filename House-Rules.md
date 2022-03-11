@@ -62,8 +62,9 @@ eg. [your-plugin.yaml] or [your-file.txt]
 - Image content should be limited to essential visual elements:
   - Images should be confined to the portion of a UI or component under discussion, such as an MFE graphic or menu. 
   - Page headers and extraneous elements should be omitted to alleviate the burden of image maintenance necessitated by updates.
-- Images should not exceed 100kb to avoid noticeable latency in rendering. Use [www.tinypng.com](www.tinypng.com) to reduce file size while maintaining quality.
-- Image size should not be hardcoded to avoid incorrect dimensions and overhead when updating.
+- Use scaling to compress images via pixel interpolation. 
+- Images should not exceed 100kb to avoid noticeable latency in rendering. Compress images via [www.tinypng.com](www.tinypng.com) to reduce file size while maintaining quality. 
+- Allow the Vuepress and CSS configurations to default image dimensions. If necessary, hardcode either the height or width parameter to force image scaling. Do not hardcode both the height and width to avoid skewing proportions.
 
 ### Conventions
 **1. Acronyms and Initialisms**
