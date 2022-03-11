@@ -53,6 +53,10 @@
 - Internal links should always be relative links.
 - Never link to source code READMEs for instructions. Instead, restate source code information explicitly. 
 
+**4. Code**
+- for placeholders in code, use brackets with ‘your’ to reference what they need to replace.\  
+eg. [your-plugin.yaml] or [your-file.txt]
+
 **4. Images**
 - Images should be included as needed to illustrate a concept or instruction.
 - Image content should be limited to essential visual elements:
