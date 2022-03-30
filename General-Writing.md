@@ -11,3 +11,9 @@
 ### Content Body
 - Limit details and explanations to company contributions, which are concepts, processes and solutions. Supplementary information and prerequisites must be referenced to provide context and clarity, but the reader should be pointed to the source material via external links.
 - Writing should be data-rich and dense with information. When describing something, use adjectives that are quantifiable such as maximum, or majority. Quantities should be numeric and represented by a value/range, order of magnitude, or percentage.
+
+### Grammar Rules of Note
+- Which vs That
+* In a defining clause, use **that**.  A defining clause gives information essential to the meaning of the sentence.
+* In non-defining clauses, use **which**.
+* Remember, which is as disposable as a sandwich bag. If you can remove the clause without destroying the meaning of the sentence, the clause is nonessential and you can use which.
