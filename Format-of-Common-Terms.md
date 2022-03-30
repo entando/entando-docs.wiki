@@ -20,7 +20,6 @@ The following list comprises the chosen formatting of terms commonly used in the
 - micro frontend
 - microservice
 - NGINX
-- page
 - page template
 - page fragment
 - plugin
@@ -37,28 +36,28 @@ As this list expands like terms will be grouped into sections (e.g. code paramet
 
 ### Entando Terms
 
--Entando Platform
--Entando Business Automation Bundle
--"future solutions"
+- Entando Platform
+- Entando Business Automation Bundle
+- "future solutions"
 Entando + [Description] + Solution
 e.g., Entando IoT Solutio or Entando Supplier Portal Solution"
--Entando Architectural Review
--Entando Innovation Labs
--Entando Upgrade Analysis
--Entando UX Standardization
+- Entando Architectural Review
+- Entando Innovation Labs
+- Entando Upgrade Analysis
+- Entando UX Standardization
 
--Entando App Builder
--Entando Component Generator
--Entando CLI
--Entando Component Repository
--Entando Web Content Management System
--Entando Identity Management System 
--Entando App Engine
--Entando Operator
+- Entando App Builder
+- Entando Component Generator
+- Entando CLI
+- Entando Component Repository
+- Entando Web Content Management System
+- Entando Identity Management System 
+- Entando App Engine
+- Entando Operator
 
--ECR component manager
--Kubernetes integration service
--Web UI
+- ECR component manager
+- Kubernetes integration service
+- Web UI
 
 
 
