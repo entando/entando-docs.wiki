@@ -9,6 +9,6 @@
   - [Usage](https://web.mit.edu/course/21/21.guide/usage.htm)
 - [Pragmatic Engineer Newsletter](https://newsletter.pragmaticengineer.com/p/becoming-a-better-writer)
 - [The Elements of Style](https://en.wikipedia.org/wiki/The_Elements_of_Style)
-
+- [Entando Glossary](https://docs.google.com/spreadsheets/d/1pwazc1a54jevudxCwFJ3LD--H0w7wKh-DgO3lG7EYrI/edit#gid=1667142327)
 
 
