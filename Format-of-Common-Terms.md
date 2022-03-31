@@ -14,6 +14,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - content attribute
 - content template
 - digital asset
+- elastic load balancer(ELB)
 - GitHub
 - Helm template
 - Kubernetes, K8s, K3s
