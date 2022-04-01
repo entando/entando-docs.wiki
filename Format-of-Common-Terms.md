@@ -39,6 +39,7 @@ As this list expands like terms will be grouped into sections (e.g. code paramet
 
 - Entando Platform
 - Entando Business Automation Bundle
+- Entando Bundle
 - "future solutions"
 Entando + [Description] + Solution
 e.g., Entando IoT Solutio or Entando Supplier Portal Solution"
