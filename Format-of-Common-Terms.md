@@ -13,6 +13,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - content type
 - content attribute
 - content template
+- Ctrl+C
 - digital asset
 - elastic load balancer(ELB)
 - FreeMarker
