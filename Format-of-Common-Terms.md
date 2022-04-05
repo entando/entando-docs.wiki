@@ -15,6 +15,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - content template
 - digital asset
 - elastic load balancer(ELB)
+- FreeMarker
 - GitHub
 - Helm template
 - Kubernetes, K8s, K3s
