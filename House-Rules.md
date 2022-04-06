@@ -55,7 +55,7 @@
 - Never link to source code READMEs for instructions. Instead, restate source code information explicitly. 
 
 **4. Placeholders**
-- For placeholders text, use all caps with ‘YOUR-’ to denote what they need to replace. Do not use backticks even for field inputs.\  
+- For placeholder text, use all caps with ‘YOUR-’ to denote what they need to replace. Do not use backticks, even for field inputs.  
 e.g., YOUR-INGRESS-IP or YOUR-CLUSTER 
 
 **4. Images**
