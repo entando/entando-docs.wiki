@@ -37,29 +37,28 @@ The following list comprises the chosen formatting of terms commonly used in the
 
 As this list expands like terms will be grouped into sections (e.g. code parameters, third party products).
 
-### Entando Terms
-
-- Entando Platform
-- Entando Business Automation Bundle
-- Entando Bundle
-- "future solutions"
-Entando + [Description] + Solution
-e.g., Entando IoT Solutio or Entando Supplier Portal Solution"
-- Entando Architectural Review
-- Entando Innovation Labs
-- Entando Upgrade Analysis
-- Entando UX Standardization
+### Entando Terms\
+do not backtick these terms
 
 - Entando App Builder
+- Entando App Engine
+- Entando Architectural Review
+- Entando Bundle
+- Entando Business Automation Bundle
 - Entando Component Generator
 - Entando CLI
 - Entando Component Repository
-- Entando Web Content Management System
-- Entando Identity Management System 
-- Entando App Engine
-- Entando Operator
 
-- ECR component manager
+- Entando + [Description] + Solution << "future solutions"
+e.g., Entando IoT Solutio or Entando Supplier Portal Solution"
+- Entando Identity Management System 
+- Entando Innovation Labs
+- Entando Operator
+- Entando Platform
+- Entando Upgrade Analysis
+- Entando UX Standardization
+- Entando Web Content Management System or Entando WCMS
+- ECR Component Manager
 - Kubernetes integration service
 - Web UI
 
