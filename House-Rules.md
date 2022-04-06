@@ -44,8 +44,8 @@
   - Use for headers to better organize a page or draw attention to a section.
 - _Italics_:
   - Minimize use except for titles of books or magazines.
-- `Back-ticks`:
-  - Use back-ticks for commands & code only.
+- `Backticks`:
+  - Use backticks for commands & code only.
 
 
 **3. Links**
@@ -55,7 +55,7 @@
 - Never link to source code READMEs for instructions. Instead, restate source code information explicitly. 
 
 **4. Placeholders**
-- For placeholders text, use all caps with ‘YOUR-’ to denote what they need to replace. Do not use back-ticks even for field inputs.\  
+- For placeholders text, use all caps with ‘YOUR-’ to denote what they need to replace. Do not use backticks even for field inputs.\  
 e.g., YOUR-INGRESS-IP or YOUR-CLUSTER 
 
 **4. Images**
