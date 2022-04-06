@@ -44,8 +44,9 @@
   - Use for headers to better organize a page or draw attention to a section.
 - _Italics_:
   - Minimize use except for titles of books or magazines.
-- `Backticks`:
-  - Language understood by an interpreter (e.g. commands, variable assignments, field inputs).
+- `Back-ticks`:
+  - Use back-ticks for commands & code only.
+
 
 **3. Links**
 - Use links to explain related concepts or tools, instead of digressing from product information.
@@ -53,9 +54,9 @@
 - Internal links should always be relative links.
 - Never link to source code READMEs for instructions. Instead, restate source code information explicitly. 
 
-**4. Code**
-- for placeholders in code, use brackets with ‘your’ to reference what they need to replace.\  
-eg. [your-plugin.yaml] or [your-file.txt]
+**4. Placeholders**
+- For placeholders text, use all caps with ‘YOUR-’ to denote what they need to replace. Do not use back-ticks even for field inputs.\  
+e.g., YOUR-INGRESS-IP or YOUR-CLUSTER 
 
 **4. Images**
 - Images should be included as needed to illustrate a concept or instruction.
