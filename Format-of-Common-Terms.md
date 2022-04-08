@@ -7,6 +7,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - backend for frontend (BFF)
 - Blueprint
 - bundle
+- CentOS
 - component
 - ConfigMap
 - content
@@ -19,7 +20,9 @@ The following list comprises the chosen formatting of terms commonly used in the
 - FreeMarker
 - GitHub
 - Helm template
+- Jest
 - Kubernetes, K8s, K3s
+- Maven
 - micro frontend
 - microservice
 - NGINX
@@ -28,12 +31,18 @@ The following list comprises the chosen formatting of terms commonly used in the
 - plugin
 - propTypes
 - REST APIs
+- Rocky
 - skeleton
 - site template
 - solution bundle
+- Swagger
 - TBD
 - web UI
+- webpack
 - widget
+
+
+
 
 As this list expands, like terms will be grouped into sections (e.g. code parameters, third party products).
 
