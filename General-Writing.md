@@ -15,7 +15,4 @@
 ### Grammar Rules of Note
 **1. Which vs That**
 * In a defining clause, use **that**.  A defining clause gives information essential to the meaning of the sentence.
-* In non-defining clauses, use **which**.
-* Remember, which is as disposable as a sandwich bag. If you can remove the clause without destroying the meaning of the sentence, the clause is nonessential and you can use **which**.
-
-2. other here
+* In non-defining clauses, use **which**. *Which* is as disposable as a sandwich bag. If you can remove the clause without destroying the meaning of the sentence, the clause is nonessential and you can use **which**.
