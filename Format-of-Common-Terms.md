@@ -18,7 +18,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - digital asset
 - elastic load balancer (ELB)
 - FreeMarker
-- GitHub
+- GitHub, git for code
 - Helm template
 - Jest
 - Kubernetes, K8s, K3s
