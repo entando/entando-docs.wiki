@@ -4,8 +4,8 @@ The following list comprises the chosen formatting of terms commonly used in the
 
 
 - app, application, web app, mobile app, portal, website
-- back end for front end (BFF)
-- blueprint
+- backend for frontend (BFF)
+- Blueprint
 - bundle
 - component
 - ConfigMap
@@ -15,7 +15,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - content template
 - Ctrl+C
 - digital asset
-- elastic load balancer(ELB)
+- elastic load balancer (ELB)
 - FreeMarker
 - GitHub
 - Helm template
@@ -35,9 +35,9 @@ The following list comprises the chosen formatting of terms commonly used in the
 - web UI
 - widget
 
-As this list expands like terms will be grouped into sections (e.g. code parameters, third party products).
+As this list expands, like terms will be grouped into sections (e.g. code parameters, third party products).
 
-### Entando Terms\
+### Entando Terms
 do not backtick these terms
 
 - Entando App Builder
@@ -48,9 +48,9 @@ do not backtick these terms
 - Entando Component Generator
 - Entando CLI
 - Entando Component Repository
-
+- Entando Component Manager
 - Entando + [Description] + Solution << "future solutions"
-e.g., Entando IoT Solutio or Entando Supplier Portal Solution"
+e.g., Entando IoT Solution or Entando Supplier Portal Solution"
 - Entando Identity Management System 
 - Entando Innovation Labs
 - Entando Operator
@@ -58,7 +58,6 @@ e.g., Entando IoT Solutio or Entando Supplier Portal Solution"
 - Entando Upgrade Analysis
 - Entando UX Standardization
 - Entando Web Content Management System or Entando WCMS
-- ECR Component Manager
 - Kubernetes integration service
 - Web UI
 
