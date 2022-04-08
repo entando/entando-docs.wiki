@@ -50,7 +50,7 @@ do not backtick these terms
 - Entando Component Repository
 - Entando Component Manager
 - Entando + [Description] + Solution << "future solutions"
-e.g., Entando IoT Solution or Entando Supplier Portal Solution"
+(e.g. Entando IoT Solution or Entando Supplier Portal Solution")
 - Entando Identity Management System 
 - Entando Innovation Labs
 - Entando Operator
