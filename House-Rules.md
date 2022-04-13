@@ -63,7 +63,9 @@ e.g., YOUR-INGRESS-IP or YOUR-CLUSTER
 - Image content should be limited to essential visual elements:
   - Images should be confined to the portion of a UI or component under discussion, such as an MFE graphic or menu. 
   - Page headers and extraneous elements should be omitted to alleviate the burden of image maintenance necessitated by updates.
-- Use scaling to compress images via pixel interpolation. 
+- Recommended tools:
+  - 
+- Use scaling to compress images via pixel interpolation. It is recommended to target 72 pixels per inch and a width of 10-14 inches.
 - Images should not exceed 100kb to avoid noticeable latency in rendering. Compress images via [www.tinypng.com](www.tinypng.com) to reduce file size while maintaining quality. 
 - Allow the Vuepress and CSS configurations to default image dimensions. If necessary, hardcode either the height or width parameter to force image scaling. Do not hardcode both the height and width to avoid skewing proportions.
 
