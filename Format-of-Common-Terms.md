@@ -56,6 +56,7 @@ do not backtick these terms
 - Entando Business Automation Bundle
 - Entando Component Generator
 - Entando CLI
+- ent 
 - Entando Component Repository
 - Entando Component Manager
 - Entando + [Description] + Solution << "future solutions"
