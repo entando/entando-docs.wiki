@@ -5,7 +5,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 
 - app, application, web app, mobile app, portal, website
 - backend for frontend (BFF)
-- Blueprint
+- blueprint
 - bundle
 - CentOS
 - component
@@ -54,17 +54,21 @@ do not backtick these terms
 - Entando Architectural Review
 - Entando Bundle
 - Entando Business Automation Bundle
+- Entando Blueprint
 - Entando Component Generator
-- Entando CLI
-- ent, backtick only when used in a command
+- Entando CLI or ent (backtick ent only when used as part of specific command) 
+- Entando cluster
 - Entando Component Repository
 - Entando Component Manager
 - Entando + [Description] + Solution << "future solutions"
 (e.g. Entando IoT Solution or Entando Supplier Portal Solution")
 - Entando Identity Management System 
+- Entando ingress
 - Entando Innovation Labs
 - Entando Operator
 - Entando Platform
+- Entando Plugin (use 'plugin' when using in a non-specific context)
+- Entando pod
 - Entando Upgrade Analysis
 - Entando UX Standardization
 - Entando Web Content Management System or Entando WCMS
