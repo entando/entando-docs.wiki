@@ -32,10 +32,13 @@ The following list comprises the chosen formatting of terms commonly used in the
 - Maven
 - micro frontend
 - microservice
+- MySQL
 - NGINX
+- Oracle
 - page template
 - page fragment
 - plugin
+- PostgreSQL
 - propTypes
 - REST APIs
 - Rocky
