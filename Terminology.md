@@ -28,6 +28,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - GitHub, git for code
 - Helm template
 - Jest
+- JSON
 - Kubernetes, K8s, K3s
 - Maven
 - micro frontend
@@ -50,7 +51,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - web UI
 - webpack
 - widget
-
+- YAML
 
 
 
