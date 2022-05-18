@@ -55,10 +55,9 @@
 - Never link to source code READMEs for instructions. Instead, restate source code information explicitly. 
 
 **4. Placeholders**
-- For placeholder text, use all caps with ‘YOUR-’ to denote what they need to replace. Do not use backticks, even for field inputs.  
-e.g., YOUR-INGRESS-IP or YOUR-CLUSTER 
+- Placeholder text denoting user-specific substitutions should consist of an instruction in all caps that begins with "YOUR" and uses hyphens to separate words, e.g. YOUR-INGRESS-IP.
 
-**4. Images**
+**5. Images**
 - Images should be included as needed to illustrate a concept or instruction.
 - Image content should be limited to essential visual elements:
   - Images should be confined to the portion of a UI or component under discussion, such as an MFE graphic or menu. 
