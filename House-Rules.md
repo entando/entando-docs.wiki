@@ -43,13 +43,13 @@
 - **Bold Text**:
   - Limited use to easily scan a page for terms/instructions. 
   - Use sparingly; save this styling element for key thoughts, takeaways, questions.
-  - Use in lieu of a header to better organize a page or draw attention to a section (e.g. ***Step 1***).
+  - Use in lieu of a header to better organize a page or draw attention to a section (e.g. **Step 1**).
 - _Italics_:
   - Minimize use; acceptable to accurately represent source material, e.g. when referencing an italicized page element.
 - `Backticks`:
   - Use to identify commands/code outside of code blocks.
-  - Backtick ***page elements***, ***navigation***, ***files***, ***directories*** and ***paths*** referenced within instructions to highlight name or location (ease of reading, processing steps to follow).
-  - ***Do not*** backtick files, directories or paths referenced outside of pointed instructions (clutters page and detracts from / interrupts content).
+  - Backtick **page elements**, **navigation**, **files**, **directories** and **paths** referenced within instructions to highlight name or location (ease of reading, processing steps to follow).
+  - **Do not** backtick files, directories or paths referenced outside of pointed instructions (clutters page and detracts from / interrupts content).
 
 
 **3. Links**
