@@ -1,7 +1,7 @@
 ### Content
 **1. General**
 - Write in service of the objective.
-- Minimum information necessary to explain the task and satisfy requirements.
+- Minimum information necessary to explain the task or concept and satisfy requirements.
 - Minimum changes to default settings and processes.
 - Separation of instruction and discussion (esp. when converting blog posts).
 
@@ -33,24 +33,28 @@
   - Capitalize the first word.
 - Instructional/Numbered Lists:
   - Steps should not include lengthy descriptions, just pointed instructions.
-  - Instructions should always be numbered, even if there is just one.
+  - Instructions should always be numbered if there is more than one in a section or under a header.
 - Bulleted lists:
   - Bullets should be concise for ease of scanning.
+- Indentation:
+  - Effective in confining supplemental information to a line item.
 
 **2. Bolds, Italics, & Backticks**
 - **Bold Text**:
-  - Use to make documents easy to scan. 
+  - Limited use to easily scan a page for terms/instructions. 
   - Use sparingly; save this styling element for key thoughts, takeaways, questions.
-  - Use for headers to better organize a page or draw attention to a section.
+  - Use in lieu of a header to better organize a page or draw attention to a section (e.g. ***Step 1***).
 - _Italics_:
-  - Minimize use except for titles of books or magazines.
+  - Minimize use; acceptable to accurately represent source material, e.g. when referencing an italicized page element.
 - `Backticks`:
-  - Use backticks for commands & code only.
+  - Use to identify commands/code outside of code blocks.
+  - Backtick ***page elements***, ***navigation***, ***files***, ***directories*** and ***paths*** referenced within instructions to highlight name or location (ease of reading, processing steps to follow).
+  - ***Do not*** backtick files, directories or paths referenced outside of pointed instructions (clutters page and detracts from / interrupts content).
 
 
 **3. Links**
 - Use links to explain related concepts or tools, instead of digressing from product information.
-- Do not overuse external links because they will often change, leading to ‘link rot”. Periodically check that the external sites are maintained.
+- Do not overuse external links because they will often change, leading to "link rot." Periodically check that external sites are maintained.
 - Internal links should always be relative links.
 - Never link to source code READMEs for instructions. Instead, restate source code information explicitly. 
 
@@ -63,20 +67,22 @@
   - Images should be confined to the portion of a UI or component under discussion, such as an MFE graphic or menu. 
   - Page headers and extraneous elements should be omitted to alleviate the burden of image maintenance necessitated by updates.
 - Recommended tools:
-  - 
-- Use scaling to compress images via pixel interpolation. It is recommended to target 72 pixels per inch and a width of 10-14 inches.
-- Images should not exceed 100kb to avoid noticeable latency in rendering. Compress images via [www.tinypng.com](www.tinypng.com) to reduce file size while maintaining quality. 
-- Allow the Vuepress and CSS configurations to default image dimensions. If necessary, hardcode either the height or width parameter to force image scaling. Do not hardcode both the height and width to avoid skewing proportions.
+  - Preview (Mac)
+- Scaling and compression:
+  - Use scaling to compress images via pixel interpolation. Recommended targets are 72 pixels per inch and a width of 10-14 inches.
+  - To avoid noticeable latency in rendering, images should not exceed 100kb. Compress images via [www.tinypng.com](www.tinypng.com) to reduce file size while maintaining quality. 
+  - Allow the Vuepress and CSS configurations to control default image dimensions. If necessary, hardcode either the height or width parameter to force image scaling. To avoid skewing proportions, do not hardcode both the height and width.
 
 ### Conventions
 **1. Acronyms and Initialisms**
+- Note that an acronym abbreviates a term or phrase into an actual word while an initialism abbreviates a term or phrase into a string of letters that do not correspond to a word. 
 - Explicitly define immediately following first use of term, e.g. micro frontend (MFE).
 - Do not include if the term will not be repeated 3x or more on the same page.
 
 **2. Common Formats**
-- Refer to [this list](https://github.com/entando/entando-docs/wiki/Format-of-Common-Terms) to ensure that terms are formatted appropriately and consistently.
+- Refer to [this list](https://github.com/entando/entando-docs/wiki/Terminology) to ensure that terms are formatted appropriately and consistently.
 - Refer to [Entando's Glossary](https://docs.google.com/spreadsheets/d/1pwazc1a54jevudxCwFJ3LD--H0w7wKh-DgO3lG7EYrI/edit#gid=1667142327) for a complete list of terms related to our product.
 
 **3. Capitalizations**
 - Capitalize a singular noun when “Entando” precedes it to indicate a proprietary entity (e.g. Entando Application).
-- Do not capitalize a plural noun when “Entando” precedes it; plurality presumes generalization (e.g. Entando bundles).
+- Do not capitalize a plural noun when “Entando” precedes it (e.g. Entando bundles); plurality presumes generalization and does not refer to a specific instance.
