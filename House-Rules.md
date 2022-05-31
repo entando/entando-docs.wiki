@@ -29,7 +29,7 @@
 **1. Lists**
 - General Guidelines:
   - Use lists for complex information with multiple attributes, e.g. within introductions.
-  - Use periods as needed. Uniform use within a list.
+  - Use periods as needed but attempt to keep it uniform throughout a list.
   - Capitalize the first word.
 - Instructional/Numbered Lists:
   - Steps should not include lengthy descriptions, just pointed instructions.
@@ -41,7 +41,7 @@
 
 **2. Bolds, Italics, & Backticks**
 - **Bold Text**:
-  - Limited use to easily scan a page for terms/instructions. 
+  - Limit use to easily scan a page for terms/instructions. 
   - Use sparingly; save this styling element for key thoughts, takeaways, questions.
   - Use in lieu of a header to better organize a page or draw attention to a section (e.g. **Step 1**).
 - _Italics_:
@@ -71,7 +71,7 @@
 - Scaling and compression:
   - Use scaling to compress images via pixel interpolation. Recommended targets are 72 pixels per inch and a width of 10-14 inches.
   - To avoid noticeable latency in rendering, images should not exceed 100kb. Compress images via [www.tinypng.com](www.tinypng.com) to reduce file size while maintaining quality. 
-  - Allow the Vuepress and CSS configurations to control default image dimensions. If necessary, hardcode either the height or width parameter to force image scaling. To avoid skewing proportions, do not hardcode both the height and width.
+  - Allow Vuepress and CSS configurations to control default image dimensions. If necessary, hardcode either the height or width parameter to force image scaling. To avoid skewing proportions, do not hardcode both the height and width.
 
 ### Conventions
 **1. Acronyms and Initialisms**
