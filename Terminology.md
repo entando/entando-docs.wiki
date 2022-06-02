@@ -10,7 +10,11 @@ Refer to the following documents for current Entando-specific terminology and a 
 The following list comprises the chosen formatting of terms commonly used in the Entando documentation:
 
 
-- app, application, web app, mobile app, portal, website
+- app 
+- application
+- API
+- AJAX
+- Angular
 - backend for frontend (BFF)
 - blueprint
 - bundle
@@ -23,31 +27,42 @@ The following list comprises the chosen formatting of terms commonly used in the
 - content template
 - Ctrl+C
 - digital asset
+- Docker
 - elastic load balancer (ELB)
 - FreeMarker
 - GitHub, git for code
 - Helm template
+- JavaScript or JS
 - Jest
 - JSON
 - Kubernetes, K8s, K3s
 - Maven
+- mobile app
 - micro frontend
 - microservice
 - MySQL
 - NGINX
 - Oracle
+- OpenShift
 - page template
 - page fragment
 - plugin
+- portal
 - PostgreSQL
 - propTypes
+- React
+- Reactjs
+- Red Hat 
 - REST APIs
 - Rocky
+- SaaS or Software as a service
 - skeleton
 - site template
 - solution bundle
 - Swagger
 - TBD
+- TypeScript
+- web app
 - web UI
 - webpack
 - widget
@@ -59,6 +74,13 @@ As this list expands, like terms will be grouped into sections (e.g. code parame
 
 ### Entando Terms
 do not backtick these terms
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+
+
+
+
+
+
 
 - Entando App Builder
 - Entando App Engine
@@ -67,23 +89,30 @@ do not backtick these terms
 - Entando Business Automation Bundle
 - Entando Blueprint
 - Entando Component Generator
-- Entando CLI or ent (backtick ent only when used as part of specific command) 
+- Entando CLI or ent CLI (backtick ent only when used as part of specific command)
+- Entando Cloud Hub 
 - Entando cluster
-- Entando Component Repository
-- Entando Component Manager
-- Entando + [Description] + Solution << "future solutions"
-(e.g. Entando IoT Solution or Entando Supplier Portal Solution")
+- Entando Component Generator
+- Entando Component Repository >> Use Local Hub instead
+- Entando Component Manager (ECM)
+- EntandoCore
+- EntandoDeBundle
+- Entando Getting Started Service
+- Entando Go Live Service
 - Entando Identity Management System 
 - Entando ingress
 - Entando Innovation Labs
-- Entando Operator
+- Entando Operator (use operator when Entando is not used)
 - Entando Platform
+- Entando Platform Capability(ies) (EPC)
 - Entando Plugin (use 'plugin' when using in a non-specific context)
-- Entando pod
+- Entando Process Automation Bundle
 - Entando Upgrade Analysis
 - Entando UX Standardization
+- Entando Web Application Security Analysis Service
 - Entando Web Content Management System or Entando WCMS
-- Kubernetes integration service
+- Local Hub (formerly ECR)
+- Kubernetes Integration service
 - Web UI
 
 
