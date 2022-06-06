@@ -1,14 +1,6 @@
-### Documentation
-
-Refer to the following documents for current Entando-specific terminology and a summary of language usage to be adopted for Entando technical writing:
-
-- [Term and Phrase Substitutions](https://docs.google.com/document/d/1yNvzM-bjFwgxAvoEYexANy2y6WJKI8cv-qQnkNoy3wA/edit)
-- [Summary of Language Guidelines and Usage](https://docs.google.com/document/d/13H3IgdyhNSA47WeEUwegST99q7t34Di88DcwsdsWLpM/edit)
-
 ### Format of Common Terms
 
 The following list comprises the chosen formatting of terms commonly used in the Entando documentation:
-
 
 - app 
 - application
@@ -69,10 +61,19 @@ The following list comprises the chosen formatting of terms commonly used in the
 - widget
 - YAML
 
+Entando Glossary:
 https://docs.google.com/spreadsheets/d/1PMzv7qhmNgZF6raVq40l-j4Mqn09lxnqGclahEmizsQ/edit#gid=963508268
 Entando Terms: do not backtick Entando terms
 
 As this list expands, like terms will be grouped into sections (e.g. code parameters, third party products).
+
+Refer to the following documents for current Entando-specific terminology and a summary of language usage to be adopted for Entando technical writing:
+
+- [Term and Phrase Substitutions](https://docs.google.com/document/d/1yNvzM-bjFwgxAvoEYexANy2y6WJKI8cv-qQnkNoy3wA/edit)
+- [Summary of Language Guidelines and Usage](https://docs.google.com/document/d/13H3IgdyhNSA47WeEUwegST99q7t34Di88DcwsdsWLpM/edit)
+
+
+
 
 
 
