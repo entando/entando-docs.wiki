@@ -33,6 +33,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - GitHub, git for code
 - Helm template
 - JavaScript or JS
+- JDBC or Javascript database connectivity
 - Jest
 - JSON
 - Kubernetes, K8s, K3s
@@ -68,53 +69,14 @@ The following list comprises the chosen formatting of terms commonly used in the
 - widget
 - YAML
 
-
+https://docs.google.com/spreadsheets/d/1PMzv7qhmNgZF6raVq40l-j4Mqn09lxnqGclahEmizsQ/edit#gid=963508268
+Entando Terms: do not backtick Entando terms
 
 As this list expands, like terms will be grouped into sections (e.g. code parameters, third party products).
 
-### Entando Terms
-do not backtick these terms
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
 
 
 
 
 
-
-- Entando App Builder
-- Entando App Engine
-- Entando Architectural Review
-- Entando Bundle
-- Entando Business Automation Bundle
-- Entando Blueprint
-- Entando Component Generator
-- Entando CLI or ent CLI (backtick ent only when used as part of specific command)
-- Entando Cloud Hub 
-- Entando cluster
-- Entando Component Generator
-- Entando Component Repository >> Use Local Hub instead
-- Entando Component Manager (ECM)
-- EntandoCore
-- EntandoDeBundle
-- Entando Getting Started Service
-- Entando Go Live Service
-- Entando Identity Management System 
-- Entando ingress
-- Entando Innovation Labs
-- Entando Operator (use operator when Entando is not used)
-- Entando Platform
-- Entando Platform Capability(ies) (EPC)
-- Entando Plugin (use 'plugin' when using in a non-specific context)
-- Entando Process Automation Bundle
-- Entando Upgrade Analysis
-- Entando UX Standardization
-- Entando Web Application Security Analysis Service
-- Entando Web Content Management System or Entando WCMS
-- Local Hub (formerly ECR)
-- Kubernetes Integration service
-- Web UI
-
-
-
-https://docs.google.com/spreadsheets/d/1pwazc1a54jevudxCwFJ3LD--H0w7wKh-DgO3lG7EYrI/edit#gid=1667142327
