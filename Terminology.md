@@ -37,6 +37,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - NGINX
 - Oracle
 - OpenShift
+- Opaque Secret: uppercase when talking about a K8s type of Secret
 - page template
 - page fragment
 - plugin
@@ -49,6 +50,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - REST APIs
 - Rocky
 - SaaS or Software as a service
+- Secret: uppercase when talking about Kubernetes Secret
 - skeleton
 - site template
 - solution bundle
