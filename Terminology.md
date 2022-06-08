@@ -21,6 +21,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - digital asset
 - Docker
 - elastic load balancer (ELB)
+- EAP
 - FreeMarker
 - GitHub, git for code
 - Helm template
@@ -63,6 +64,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - web UI
 - webpack
 - widget
+- WildFly
 - YAML
 
 Entando Glossary:
