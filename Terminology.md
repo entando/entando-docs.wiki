@@ -51,12 +51,14 @@ The following list comprises the chosen formatting of terms commonly used in the
 - Rocky
 - SaaS or Software as a service
 - Secret: uppercase when talking about Kubernetes Secret
+- server-side
 - skeleton
 - site template
 - solution bundle
 - Swagger
 - TBD
 - TypeScript
+- user-facing
 - web app
 - web UI
 - webpack
