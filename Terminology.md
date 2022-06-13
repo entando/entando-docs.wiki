@@ -36,6 +36,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - microservice
 - MySQL
 - NGINX
+- OAuth
 - Oracle
 - OpenShift
 - Opaque Secret: uppercase when talking about a K8s type of Secret
