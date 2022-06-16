@@ -1,3 +1,4 @@
+- [What Makes a Great Developer Experience?]https://leerob.io/blog/developer-experience-examples (points to remember when writing for developers)
 - [AIAA Effective Technical Writing Elements](https://www.aiaa.org/docs/default-source/uploadedfiles/career/career-center/technical-writing-park.pdf?sfvrsn=22882b88_0)
 - [Mayfield Guide to Tech Writing from MIT](https://web.mit.edu/course/21/21.guide/home.htm)
   - [Audience](https://web.mit.edu/course/21/21.guide/audience.htm)
