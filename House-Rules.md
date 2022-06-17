@@ -59,9 +59,9 @@
 - Never link to source code READMEs for instructions. Instead, restate source code information explicitly. 
 
 **4. Placeholders, field names, variable names**
-- All names used for variables should have meaningful names. Whether it is variable names in code or placeholder, for samples or examples, the name should make very clear what they stand in for. In these cases, longer names are acceptable. Never use arbitrary names like ‘foo.’
-- Text for entering into fields should use double quotes to signify them.
-- Placeholder text denoting user-specific substitutions should consist of names in caps that begins with "YOUR" and uses hyphens to separate words, e.g. YOUR-INGRESS-IP.
+- All variable names should be meaningful, clear and accurate.
+- Field text should be signified with double quotes.
+- Placeholder text denoting user-specific substitutions should be capitalized, begin with "YOUR" and use hyphens to separate words, e.g. YOUR-INGRESS-IP.
 
 **5. Images**
 - Images should be included as needed to illustrate a concept or instruction.
