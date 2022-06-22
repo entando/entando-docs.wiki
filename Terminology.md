@@ -47,7 +47,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - PostgreSQL
 - propTypes
 - React
-- Reactjs
+- ReactJS
 - Red Hat 
 - REST APIs
 - Rocky
