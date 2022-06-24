@@ -17,6 +17,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - content type
 - content attribute
 - content template
+- cluster, Entando cluster
 - Ctrl+C
 - digital asset
 - Docker
@@ -25,6 +26,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - FreeMarker
 - GitHub, git for code
 - Helm template
+- ingress, Entando ingress
 - JavaScript or JS
 - JDBC or Javascript database connectivity
 - Jest
@@ -39,10 +41,12 @@ The following list comprises the chosen formatting of terms commonly used in the
 - OAuth
 - Oracle
 - OpenShift
+- operator, Entando Operator
 - Opaque Secret: uppercase when talking about a K8s type of Secret
 - page template
 - page fragment
-- plugin
+- plugin, Entando Plugin
+- pod, Entando pod
 - portal
 - PostgreSQL
 - propTypes
