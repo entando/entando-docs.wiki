@@ -30,6 +30,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - JavaScript or JS
 - JDBC or Javascript database connectivity
 - Jest
+- JHipster
 - JSON
 - Kubernetes, K8s, K3s
 - Maven
