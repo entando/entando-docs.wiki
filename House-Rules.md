@@ -88,9 +88,5 @@
 **3. Capitalizations**
 - Capitalize a singular noun when “Entando” precedes it to indicate a proprietary entity (e.g. Entando Application).
 - Do not capitalize a plural noun when “Entando” precedes it (e.g. Entando bundles); plurality presumes generalization and does not refer to a specific instance.
-- Capitalize Entando components that have been customized. Do not capitalize parts that are more general.
-   - Entando cluster
-   - Entando pod
-   - Entando ingress 
-   - Entando Operator 
-   - Entando Plugin
+- Capitalize Entando components that have been customized. Do not capitalize general references.
+
