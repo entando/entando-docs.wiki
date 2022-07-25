@@ -62,6 +62,8 @@ The following list comprises the chosen formatting of terms commonly used in the
 - skeleton
 - site template
 - solution bundle
+- Spring 
+- Spring Boot
 - Swagger
 - TBD
 - TypeScript
