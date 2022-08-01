@@ -21,6 +21,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - Ctrl+C
 - digital asset
 - Docker
+- Docker Compose
 - elastic load balancer (ELB)
 - EAP
 - FreeMarker
