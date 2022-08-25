@@ -22,6 +22,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - digital asset
 - Docker
 - Docker Compose
+- docker-compose for commands
 - elastic load balancer (ELB)
 - EAP
 - FreeMarker
