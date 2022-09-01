@@ -50,6 +50,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - page fragment
 - plugin, Entando Plugin
 - pod, Entando pod
+- pop-up pop-ups
 - portal
 - PostgreSQL
 - propTypes
