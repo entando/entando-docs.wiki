@@ -34,6 +34,7 @@
 - Instructional/Numbered Lists:
   - Steps should not include lengthy descriptions, just pointed instructions.
   - Instructions should always be numbered if there is more than one in a section or under a header.
+  - Numbered instructions followed by commands or code change should end with a colon stop
 - Bulleted lists:
   - Bullets should be concise for ease of scanning.
 - Indentation:
