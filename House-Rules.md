@@ -17,6 +17,7 @@
   - _Application Details_
   - _Resources_
     - _Source Code_
+  - _Next Steps_
 - Example: [Entando Customer Portal structure](https://github.com/entando/entando-docs/wiki/Sample-Tutorial-Sections)
 
 ### Tone
