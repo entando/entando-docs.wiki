@@ -74,6 +74,7 @@
   - Preview (Mac)
 - Scaling and compression:
   - Use scaling to compress images via pixel interpolation. Recommended targets are 72 pixels per inch and a width of 10-14 inches.
+  - Adjust Image Size to a maximum of 14 inches width.
   - To avoid noticeable latency in rendering, images should not exceed 100kb. Compress images via [www.tinypng.com](www.tinypng.com) to reduce file size while maintaining quality. 
   - Allow Vuepress and CSS configurations to control default image dimensions. If necessary, hardcode either the height or width parameter to force image scaling. To avoid skewing proportions, do not hardcode both the height and width.
 
