@@ -28,9 +28,10 @@ The following list comprises the chosen formatting of terms commonly used in the
 - EAP
 - FreeMarker
 - GitHub, git for code
+- Gradle
 - Helm template
 - ingress, Entando ingress
-- JavaScript or JS
+- Java, JavaScript or JS
 - JDBC or Javascript database connectivity
 - Jest
 - JHipster
