@@ -17,11 +17,11 @@
 * In a defining clause, use *that*.  A defining clause gives information essential to the meaning of the sentence.
 * In non-defining clauses, use *which*. *Which* is as disposable as a sandwich bag. If you can remove the clause without destroying the meaning of the sentence, the clause is nonessential and you can use *which*.
 
-**2. a vs an
+**2. a vs an**
 * The indefinite articles 'a' and 'an' follow the sound, not the spelling.
-an hour
-an honorable fellow
-an unfair world
-a historic moment
-a utopian idea
-a one-track mind
+- an hour
+- an honorable fellow
+- an unfair world
+- a historic moment
+- a utopian idea
+- a one-track mind
