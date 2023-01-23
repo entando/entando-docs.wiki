@@ -19,9 +19,9 @@
 
 **2. a vs an**
 * The indefinite articles 'a' and 'an' follow the sound, not the spelling.
-- an hour
-- an honorable fellow
-- an unfair world
-- a historic moment
-- a utopian idea
-- a one-track mind
+  - an hour
+  - an honorable fellow
+  - an unfair world
+  - a historic moment
+  - a utopian idea
+  - a one-track mind
