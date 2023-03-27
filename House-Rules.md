@@ -3,7 +3,7 @@
 - Write in service of the objective.
 - Minimum information necessary to explain the task or concept and satisfy requirements.
 - Minimum changes to default settings and processes.
-- Separation of instruction and discussion (esp. when converting blog posts).
+- Separation of instruction and discussion (especially when converting blog posts).
 
 **2. Informational and Instructional Paragraphs**
 - Refer to these [sample paragraphs](https://github.com/entando/entando-docs/wiki/Samples-of-Instructional-and-Informational-Content) for the style our documents should strive to maintain.
@@ -29,7 +29,7 @@
 ### Page Components
 **1. Lists**
 - General Guidelines:
-  - Use lists for complex information with multiple attributes, e.g. within introductions.
+  - Use lists for complex information with multiple attributes, e.g., within introductions.
   - Use periods as needed but attempt to keep it uniform throughout a list.
   - Capitalize the first word.
 - Instructional/Numbered Lists:
@@ -45,9 +45,9 @@
 - **Bold Text**:
   - Limit use to easily scan a page for terms/instructions. 
   - Use sparingly; save this styling element for key thoughts, takeaways, questions.
-  - Use in lieu of a header to better organize a page or draw attention to a section (e.g. **Step 1**).
+  - Use in lieu of a header to better organize a page or draw attention to a section (e.g., **Step 1**).
 - _Italics_:
-  - Minimize use; acceptable to accurately represent source material, e.g. when referencing an italicized page element.
+  - Minimize use; acceptable to accurately represent source material, e.g., when referencing an italicized page element.
 - `Backticks`:
   - Use to identify commands/code outside of code blocks.
   - Backtick **page elements**, **navigation**, **files**, **directories** and **paths** referenced within instructions to highlight name or location (ease of reading, processing steps to follow).
@@ -63,7 +63,7 @@
 **4. Placeholders, field names, variable names**
 - All variable names should be meaningful, clear and accurate.
 - Field text should be signified with double quotes.
-- Placeholder text denoting user-specific substitutions should be capitalized, begin with "YOUR" and use hyphens to separate words, e.g. YOUR-INGRESS-IP.
+- Placeholder text denoting user-specific substitutions should be capitalized, begin with "YOUR" and use hyphens to separate words, e.g., YOUR-INGRESS-IP.
 
 **5. Images**
 - Images should be included as needed to illustrate a concept or instruction.
@@ -81,7 +81,7 @@
 ### Conventions
 **1. Acronyms and Initialisms**
 - Note that an acronym abbreviates a term or phrase into an actual word while an initialism abbreviates a term or phrase into a string of letters that do not correspond to a word. 
-- Explicitly define immediately following first use of term, e.g. micro frontend (MFE).
+- Explicitly define immediately following first use of term, e.g., micro frontend (MFE).
 - Do not include if the term will not be repeated 3x or more on the same page.
 
 **2. Common Formats**
@@ -90,6 +90,6 @@
 
 **3. Capitalizations**
 - Capitalize a singular noun when “Entando” precedes it to indicate a proprietary entity (e.g. Entando Application).
-- Do not capitalize a plural noun when “Entando” precedes it (e.g. Entando bundles); plurality presumes generalization and does not refer to a specific instance.
+- Capitalize a plural noun only when “Entando” precedes it (e.g., Entando Bundles); plurality presumes generalization and does not refer to a specific instance.
 - Capitalize Entando components that have been customized. Do not capitalize general references.
 
