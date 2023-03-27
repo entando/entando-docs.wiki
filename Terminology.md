@@ -80,9 +80,8 @@ The following list comprises the chosen formatting of terms commonly used in the
 - WildFly
 - YAML
 
-Entando Glossary:
-https://docs.google.com/spreadsheets/d/1PMzv7qhmNgZF6raVq40l-j4Mqn09lxnqGclahEmizsQ/edit#gid=963508268
-Entando Terms: do not backtick Entando terms
+- [Entando Glossary](https://docs.google.com/spreadsheets/d/1mbwISMuv0oaKfjmp8qz8xccV6IscVI6mCXvfibjjSLo/edit#gid=963508268)
+- Do not backtick Entando terminology
 
 As this list expands, like terms will be grouped into sections (e.g. code parameters, third party products).
 
