@@ -13,11 +13,11 @@
 - Writing should be data-rich and dense with information. When describing something, use adjectives that are quantifiable such as maximum, or majority. Quantities should be numeric and represented by a value/range, order of magnitude, or percentage.
 
 ### Grammar Rules of Note
-**1. Which vs That**
+**1. "which" vs "that"**
 * In a defining clause, use *that*.  A defining clause gives information essential to the meaning of the sentence.
 * In non-defining clauses, use *which*. *Which* is as disposable as a sandwich bag. If you can remove the clause without destroying the meaning of the sentence, the clause is nonessential and you can use *which*.
 
-**2. a vs an**
+**2. "a" vs "an"**
 * The indefinite articles 'a' and 'an' follow the sound, not the spelling.
   - an hour
   - an honorable fellow
