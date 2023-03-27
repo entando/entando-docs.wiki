@@ -5,7 +5,7 @@
 
 **2. Verbs**
 - Use simple tenses when possible:
-  - Simple tenses are present and past, e.g I go, she went.
+  - Simple tenses are present and past, e.g., I go, she went.
   - Avoid future or progressive tenses such as: is going, will be going, they will go, was going.
 - Use present tense when possible:
   - Staying in the present is important when describing the operation of modern electronics or software.  It’s normal to expect to move into the future tense when describing two successive events.  However, the present tense effectively implies the instantaneous nature of sequential computing operations.
@@ -15,4 +15,4 @@
   - Place the verb near the beginning of the sentence (and close to the subject).
   - Maintain a high verb/word ratio.
   - Avoid “to be” verbs (am, is, are, was, were, being, been, be) in favor of verbs describing the action.
-  - Convert nouns from verbs (i.e. a condition of action ending in -ment, tion, al, ization, etc.) and abstract nouns into verbs.
+  - Convert nouns from verbs (i.e., a condition of action ending in -ment, tion, al, ization) and abstract nouns into verbs.
