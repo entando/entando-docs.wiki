@@ -1,3 +1,8 @@
+### Entando Definitions for common terms
+- custom image vs custom configuration: It's only a custom image if the client creates their own image, generally forked from the corresponding de-app repo. Using env variables does not modify the image and can be referred to as a custom configuration.
+
+
+
 ### Format of Common Terms
 
 The following list comprises the chosen formatting of terms commonly used in the Entando documentation:
