@@ -47,6 +47,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - micro frontend
 - microservice
 - MySQL
+- npm
 - NGINX
 - OAuth
 - Oracle
