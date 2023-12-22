@@ -9,7 +9,16 @@
 - Refer to these [sample paragraphs](https://github.com/entando/entando-docs/wiki/Samples-of-Instructional-and-Informational-Content) for the style our documents should strive to maintain.
 
 **3. Tutorial Structure**
-- Organize the page with the following structure. Note: this is the recommended starting point, not a template. Add and remove sections as they are relevant.
+Best Practices:
+Audience Awareness: Start with a simple method and progressively introduce more advanced techniques in subsequent tutorials.
+
+Learning Objectives: Clearly define the learning objectives of your tutorial. If the goal is to introduce a concept, the simplest method may be sufficient. Different methods might be described in more advanced tutorials to show complexity or versatility. 
+
+Progressive Complexity: Structure your tutorials in a way that introduces complexity gradually. Begin with the basics and build upon them, providing additional methods as learners progress.
+
+Ultimately, a combination of both approaches can be effective, especially in more comprehensive learning materials where simple methods lay the foundation and various methods offer deeper insights.
+
+- Organize tutorials with the following structure. Note this is the recommended starting point, not a template. Add and remove sections as necessary.
   - _Introduction_
   - _Installation_
     - _Prerequisites_
