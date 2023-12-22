@@ -62,6 +62,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - portal
 - PostgreSQL
 - propTypes
+- QEMU
 - React
 - ReactJS
 - Red Hat 
