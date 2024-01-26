@@ -15,4 +15,4 @@
   - Place the verb near the beginning of the sentence (and close to the subject).
   - Maintain a high verb/word ratio.
   - Avoid “to be” verbs (am, is, are, was, were, being, been, be) in favor of verbs describing the action.
-  - Convert nouns from verbs (i.e., a condition of action ending in -ment, tion, al, ization) and abstract nouns into verbs.
+  - Convert nouns and abstract nouns into verbs (i.e., recommendation --> recommend) for an active voice.
