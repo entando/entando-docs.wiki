@@ -22,7 +22,7 @@ To use Git on the command line, you'll need to download, install, and configure 
 
 If you want to work with Git locally, but don't want to use the command line, you can instead download and install the [GitHub Desktop](https://desktop.github.com/) client. For more information, see "[Installing and configuring GitHub Desktop](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop)."
 
-## Tone for Release Notes
+## Release Notes Sample
 
 1. Welcome to the April 2024 release of Visual Studio Code. There are many updates in this version that we hope you'll like, some of the key highlights include:
 * [Preview Markdown images & videos](https://code.visualstudio.com/raw/#hover-to-preview-images-and-videos-in-markdown) - Hover over a link to preview images & videos in Markdown.
