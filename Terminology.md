@@ -54,6 +54,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - OAuth
 - Oracle
 - OpenShift
+- open source (no dash)
 - operator, Entando Operator
 - Opaque Secret: uppercase when talking about a K8s type of Secret
 - page template
