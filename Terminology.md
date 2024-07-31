@@ -36,6 +36,7 @@ The following list comprises the chosen formatting of terms commonly used in the
 - Gradle
 - Helm template
 - ingress, Entando ingress
+- IntelliJ
 - Java, JavaScript or JS
 - JDBC or Javascript database connectivity
 - Jest
@@ -47,8 +48,9 @@ The following list comprises the chosen formatting of terms commonly used in the
 - micro frontend
 - microservice
 - MySQL
-- npm
+- NetBeans
 - NGINX
+- npm
 - OAuth
 - Oracle
 - OpenShift
