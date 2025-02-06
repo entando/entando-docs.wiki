@@ -41,10 +41,11 @@ Ultimately, a combination of both approaches can be effective, especially in mor
   - Use lists for complex information with multiple attributes, e.g., within introductions.
   - Use periods as needed but attempt to keep it uniform throughout a list.
   - Capitalize the first word.
-- Instructional/Numbered Lists:
+- Instructions/Numbered Lists:
   - Steps should not include lengthy descriptions, just pointed instructions.
   - Instructions should always be numbered if there is more than one in a section or under a header.
-  - Numbered instructions followed by commands or code change should end with a colon stop
+  - Numbered instructions followed by commands or code change should end with a colon stop.
+  - For better readability, if a list or a set of instructions has more than 3 items, they should be numbered or include letters to organize them. i.e., A, B, C, for a list of subheadings or types
 - Bulleted lists:
   - Bullets should be concise for ease of scanning.
 - Indentation:
